@@ -70,9 +70,11 @@ identifier = "form"
 url = "/form/"
 weight = 7
 [[menu.main]]
-name = "  قلم‌من"
+name = "قلم‌من"
 identifier = "librrary"
 url = "https://i-pen.ir"
 weight = 8
+[menu.main.params]
+  target = "_blank"
 
 
