@@ -63,7 +63,7 @@
         </div>
       </div>
       <h5 dir="rtl" class="divider text-right text-dark"> {{ range .Site.Menus.main }}
-        <a class="nav-link" href="{{ .URL }}">{{ .Name }}</a>
+        <a class="nav-link" href="{{ .URL }}" {{ with .Params.target }}target="{{ . }}" rel="noopener noreferrer"{{ end }}>{{ .Name }}</a>
         {{ end }}
         
       </h5>
