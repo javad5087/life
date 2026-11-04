@@ -67,7 +67,7 @@ function selectTrack(title, artist, url, element) {
         </div>
       </div>
       <h5 dir="rtl" class="divider text-right text-dark"> دسته‌ها: {{ range .Site.Menus.main }}
-        <a class="nav-link" href="{{ .URL }}">{{ .Name }}</a>
+        <a class="nav-link" href="{{ .URL }}" {{ with .Params.target }}target="{{ . }}" rel="noopener noreferrer"{{ end }}>{{ .Name }}</a>
         {{ end }}
         | تعداد نوشته‌ها {{ len .Site.RegularPages }}
       </h5>
