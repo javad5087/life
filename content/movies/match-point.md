@@ -63,7 +63,7 @@ duration: 124
 
 
 
-[^1]: https://fa.wikipedia.org/wiki/%D8%A7%D9%85%D8%AA%DB%8C%D8%A7%D8%B2_%D9%86%D9%87%D8%A7%DB%8C%DB%8C
+[^1]:  [ویکیپدیا](https://fa.wikipedia.org/wiki/%D8%A7%D9%85%D8%AA%DB%8C%D8%A7%D8%B2_%D9%86%D9%87%D8%A7%DB%8C%DB%8C)
 
 
-[^2]: https://tvworld.info/showthread.php?t=40254
+[^2]: [تی وی ورد](https://tvworld.info/showthread.php?t=40254)
